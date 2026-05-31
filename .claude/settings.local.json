@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /workspace 2>&1 | head; echo \"===\"; ls \"/mnt/c/Users/vvino/portfolio\" 2>&1 | head; echo \"===C===\"; ls \"/c/Users/vvino/portfolio\" 2>&1 | head)",
+      "PowerShell(\"MARKER_ABC\")",
+      "PowerShell(Set-Location \"C:\\\\Users\\\\vvino\\\\portfolio\"; npm install 2>&1 | Tee-Object -FilePath \"C:\\\\Users\\\\vvino\\\\portfolio\\\\install.log\"; \"DONE_EXIT_$LASTEXITCODE\" | Out-File -Append \"C:\\\\Users\\\\vvino\\\\portfolio\\\\install.log\")",
+      "PowerShell(Set-Location \"C:\\\\Users\\\\vvino\\\\portfolio\"; $env:PORT=3000; npm run start)"
+    ]
+  }
+}

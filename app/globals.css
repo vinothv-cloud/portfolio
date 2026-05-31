@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ececec;
+  --ink: #1d1d1f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(180deg, #efefef 0%, #e6e6e6 50%, #ededed 100%);
+  background-attachment: fixed;
+  color: #86868b;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar — light */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #e6e6e6;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #c4c4c4;
+  border: 3px solid #e6e6e6;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ababab;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(29, 29, 31, 0.12);
+  color: #1d1d1f;
+}
+
+/* Hide scrollbar for the left panel (keeps scroll, removes the visible track line) */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+  width: 0;
+  height: 0;
+}
+
+/* Giant ghosted watermark typography */
+.watermark {
+  color: transparent;
+  -webkit-text-stroke: 0;
+  background: linear-gradient(180deg, #dedede 0%, #e8e8e8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
